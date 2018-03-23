@@ -1,6 +1,8 @@
 ## Linux (Ubuntu)
 
-### Instalamos un servidor web simple basado en node
+### Instalamos un servidor web simple
+
+Nuestro juego estará en una página web simple, para poder desarrollarlo en nuestra computadora vamos a necesitar tener instalado un servidor web básico que nos permita mostrar esta página web que va a estar en nuestra máquina en un navegador como puede ser el chrome.
 
 instalamos nvm
 
