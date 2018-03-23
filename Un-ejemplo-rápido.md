@@ -1,6 +1,6 @@
 Creamos una carpeta en nuestra computadora donde guardar nuestro juego
 
-    ~/git/juegos/prueba
+    ~/juegos/prueba
 
 adentro guardamos en engine de phaser
 
@@ -80,7 +80,7 @@ function create ()
 abrimos la consola en la carpeta exterior y ejecutamos el servidor web
 
 ```
-christian@katt-lnvo:~/git/juegos$ http-server prueba
+christian@katt-lnvo:~/juegos$ http-server prueba
 Starting up http-server, serving prueba
 Available on:
 http://127.0.0.1:8080
