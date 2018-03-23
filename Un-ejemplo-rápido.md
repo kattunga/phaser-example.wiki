@@ -29,7 +29,7 @@ Uno de estos archivos va a ser una pagina web básica (en blanco) que va a conte
 
 Estos 2 archivos podemos crearlos cuan cualquier editor de texto simple.
 
-El primer archivo es nuestra página web, se va a llamar index.html
+El primer archivo es nuestra página web, se va a llamar `index.html`
 
 ```
 <!DOCTYPE html>
