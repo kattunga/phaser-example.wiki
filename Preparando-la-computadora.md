@@ -99,4 +99,4 @@ http://10.10.10.8:8080
 Hit CTRL-C to stop the server
 ```
 
-abrimos el explorador en la dirección que nos indica y veremos una demo
+abrimos el explorador en la dirección http://127.0.0.1:8080 y veremos nuestro primer juego
