@@ -1,1 +1,1 @@
-[Home](wiki)
+[Home](https://github.com/kattunga/phaser-example/wiki)
