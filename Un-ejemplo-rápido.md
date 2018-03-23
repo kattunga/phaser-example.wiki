@@ -1,16 +1,4 @@
-### Que necesitamos
-
-* Un editor: Visual Studio Code
-* Un servidor web simple: Node
-* Un framework Phaser
-
-Vamos a necesitar un servidor web local para trabajar, para esto usamos node.
-
-    npm install http-server -g
-
 Creamos una carpeta en nuestra computadora donde guardar nuestro juego
-
-Supongamos que la la carpeta la creamos en 
 
     ~/git/juegos/prueba
 
