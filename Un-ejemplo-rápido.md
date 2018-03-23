@@ -1,4 +1,5 @@
 ### Que necesitamos
+
 * Un editor: Visual Studio Code
 * Un servidor web simple: Node
 * Un framework Phaser
@@ -100,3 +101,10 @@ Hit CTRL-C to stop the server
 ```
 
 abrimos el explorador en la dirección http://127.0.0.1:8080 y veremos nuestro primer juego
+
+## Que es lo que hicimos?
+
+Creamos 3 elementos:
+Un fondo
+Un objeto que se mueve
+Otro objeto que sigue al anterior (fuego)
