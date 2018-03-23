@@ -6,14 +6,14 @@ dentro de esta carpeta creamos otra con el nombre del juego que vamos a hacer en
 
     ~/juegos/ejemplo
 
-adentro de esta carpeta vamos a guardar un archivo que nos brinda el framework para poder desarrollar de forma simple un juego en lenguaje javascript.
+Dentro de esta carpeta vamos a guardar un archivo que nos brinda el framework para poder desarrollar de forma simple un juego en lenguaje javascript.
 
 Descargamos el archivo de la siguiente dirección y lo guardamos en la carpeta `~/juegos/ejemplo`.  
 Hace click con el botón derecho del mouse en el link siguiente y selecciona `Guardar enlace como...`
 
 https://github.com/photonstorm/phaser/releases/download/v3.3.0/phaser.min.js  
 
-dentro creamos otra carpeta llamada assets donde vamos a guardar algunas imágenes que vamos a usar para armar nuestro juego ejemplo.
+Dentro de la carpeta ejemplo creamos otra carpeta llamada `assets` donde vamos a guardar algunas imágenes que vamos a usar para armar nuestro juego ejemplo.
 
 http://labs.phaser.io/assets/skies/space3.png  
 http://labs.phaser.io/assets/sprites/phaser3-logo.png  
