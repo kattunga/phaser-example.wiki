@@ -15,6 +15,8 @@ https://github.com/photonstorm/phaser/releases/download/v3.3.0/phaser.min.js
 
 Dentro de la carpeta ejemplo creamos otra carpeta llamada `assets` donde vamos a guardar algunas imágenes que vamos a usar para armar nuestro juego ejemplo.
 
+    ~/juegos/ejemplo/assets
+
 http://labs.phaser.io/assets/skies/space3.png  
 http://labs.phaser.io/assets/sprites/phaser3-logo.png  
 http://labs.phaser.io/assets/particles/red.png  
