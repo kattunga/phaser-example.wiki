@@ -25,7 +25,7 @@ http://labs.phaser.io/assets/particles/red.png
 
 En el raíz de nuestro proyecto `~/juegos/ejemplo` vamos a crear 2 archivos nuevos:
 
-Uno de estos archivos es una pagina web básica que va a contener el juego en una ventana y el otro archivo es el código de nuestro juego.
+Uno de estos archivos va a ser una pagina web básica (en blanco) que va a contener el juego en una ventana y el otro archivo es el código de nuestro juego.
 
 index.html
 ```
