@@ -93,10 +93,13 @@ function create ()
 }
 ```
 
-abrimos la consola en la carpeta exterior y ejecutamos el servidor web
+Usando el botón derecho del mouse abrimos el terminal la carpeta exterior `~/juegos`.
+
+y ejecutamos el siguiente comando que va a prender el servidor web de nuestra máquina para poder ver la página web que creamos.
+
+    http-server ejemplo
 
 ```
-christian@katt-lnvo:~/juegos$ http-server ejemplo
 Starting up http-server, serving ejemplo
 Available on:
 http://127.0.0.1:8080
