@@ -17,6 +17,8 @@ Dentro de la carpeta ejemplo creamos otra carpeta llamada `assets` donde vamos a
 
     ~/juegos/ejemplo/assets
 
+Dentro de esta carpeta vamos a guardar los siguientes archivos, los descargamos de la misma manera.
+
 http://labs.phaser.io/assets/skies/space3.png  
 http://labs.phaser.io/assets/sprites/phaser3-logo.png  
 http://labs.phaser.io/assets/particles/red.png  
