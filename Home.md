@@ -17,13 +17,13 @@ Supongamos que la la carpeta la creamos en
 
 adentro guardamos en engine de phaser
 
-    https://github.com/photonstorm/phaser/releases/download/v3.3.0/phaser.min.js
+https://github.com/photonstorm/phaser/releases/download/v3.3.0/phaser.min.js  
 
 dentro creamos otra carpeta llamada assets donde vamos a guardar alguna imagenes para el juego
 
-    http://labs.phaser.io/assets/skies/space3.png
-    http://labs.phaser.io/assets/sprites/phaser3-logo.png
-    http://labs.phaser.io/assets/particles/red.png
+http://labs.phaser.io/assets/skies/space3.png  
+http://labs.phaser.io/assets/sprites/phaser3-logo.png  
+http://labs.phaser.io/assets/particles/red.png  
 
 En el raiz de nuestro proyecto donde guardamos el engine creamos 2 archivos:
 
