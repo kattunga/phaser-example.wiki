@@ -1,5 +1,3 @@
-## Preparando la computadora
-
 ### Que necesitamos
 * Un editor: Visual Studio Code
 * Un servidor web simple: Node
