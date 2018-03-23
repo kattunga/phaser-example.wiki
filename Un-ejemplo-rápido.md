@@ -23,7 +23,7 @@ http://labs.phaser.io/assets/skies/space3.png
 http://labs.phaser.io/assets/sprites/phaser3-logo.png  
 http://labs.phaser.io/assets/particles/red.png  
 
-En el raíz de nuestro proyecto `~/juegos/ejemplo` creamos 2 archivos:
+En el raíz de nuestro proyecto `~/juegos/ejemplo` vamos a crear 2 archivos nuevos:
 
 Uno de estos archivos es una pagina web básica que va a contener el juego en una ventana y el otro archivo es el código de nuestro juego.
 
