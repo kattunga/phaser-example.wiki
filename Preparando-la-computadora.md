@@ -24,6 +24,8 @@ instalamos http-server en forma global para nuestra sesión.
 
 ### Instalamos Visual Studio Code
 
+Visual Studio Code es un editor de archivos especializado para programar.
+
 Descargamos el archivo .deb de https://code.visualstudio.com/
 
 Lo instalamos con un doble click o desde linea de comando
