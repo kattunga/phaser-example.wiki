@@ -99,6 +99,8 @@ y ejecutamos el siguiente comando que va a prender el servidor web de nuestra m√
 
     http-server ejemplo
 
+Si est√° bien vemos que el comando devuelve los siguientes mensajes.
+
 ```
 Starting up http-server, serving ejemplo
 Available on:
