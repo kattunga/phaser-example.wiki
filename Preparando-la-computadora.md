@@ -91,7 +91,8 @@ function create ()
 abrimos la consola en la carpeta exterior y ejecutamos el servidor web
 
 ```
-christian@katt-lnvo:~/git/juegos$ http-server pruebaStarting up http-server, serving prueba
+christian@katt-lnvo:~/git/juegos$ http-server prueba
+Starting up http-server, serving prueba
 Available on:
 http://127.0.0.1:8080
 http://10.10.10.8:8080
