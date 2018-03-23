@@ -1,2 +1,2 @@
-[Home](https://github.com/kattunga/phaser-example/wiki)  
+[Home](/)  
 [Preparando la computadora](Preparando-la-computadora)  
