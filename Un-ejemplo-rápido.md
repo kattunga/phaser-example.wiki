@@ -105,6 +105,6 @@ abrimos el explorador en la dirección http://127.0.0.1:8080 y veremos nuestro p
 ## Que es lo que hicimos?
 
 Creamos 3 elementos:
-Un fondo
-Un objeto que se mueve
-Otro objeto que sigue al anterior (fuego)
+* Un fondo
+* Un objeto que se mueve
+* Otro objeto que sigue al anterior (fuego)
