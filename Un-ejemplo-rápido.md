@@ -1,6 +1,10 @@
-Creamos una carpeta en nuestra computadora donde guardar nuestro juego
+Creamos una carpeta en nuestra computadora donde guardar nuestros juegos
 
-    ~/juegos/prueba
+    ~/juegos
+
+dentro de esta carpeta creamos otra con el nombre del juego que vamos a hacer en este ejemplo.
+
+    ~/juegos/ejemplo
 
 adentro guardamos en engine de phaser
 
@@ -80,8 +84,8 @@ function create ()
 abrimos la consola en la carpeta exterior y ejecutamos el servidor web
 
 ```
-christian@katt-lnvo:~/juegos$ http-server prueba
-Starting up http-server, serving prueba
+christian@katt-lnvo:~/juegos$ http-server ejemplo
+Starting up http-server, serving ejemplo
 Available on:
 http://127.0.0.1:8080
 http://10.10.10.8:8080
