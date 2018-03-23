@@ -28,6 +28,6 @@ Visual Studio Code es un editor de archivos especializado para programar.
 
 Descargamos el archivo .deb de https://code.visualstudio.com/
 
-Lo instalamos con un doble click o desde linea de comando
+Lo instalamos con un doble click o abrimos el linea de comando en la carpeta que descargamos el archivo.
 
     dpkg -i code_xxxxxxxxxxxx_amd64.deb
