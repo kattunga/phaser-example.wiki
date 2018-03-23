@@ -1,6 +1,6 @@
 ## Linux (Ubuntu)
 
-### Instalamos un servidor http simple basado en node
+### Instalamos un servidor web simple basado en node
 
 instalamos nvm
 
