@@ -6,6 +6,8 @@ Nuestro juego estará en una página web simple, para poder desarrollarlo en nue
 
 Este servidor esta hecho en node.js que es un lenguaje de programación. Por lo cual vamos a instalar: el instalador de node, el node y el servidor web en este orden.
 
+Abrimos un terminal de linea de comandos en nuestra maquina.
+
 instalamos nvm (instalador de node)
 
     wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash
