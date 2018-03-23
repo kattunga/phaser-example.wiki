@@ -12,7 +12,7 @@ Descargamos el archivo de la siguiente dirección y lo guardamos en la carpeta ~
 
 https://github.com/photonstorm/phaser/releases/download/v3.3.0/phaser.min.js  
 
-dentro creamos otra carpeta llamada assets donde vamos a guardar alguna imagenes para el juego
+dentro creamos otra carpeta llamada assets donde vamos a guardar algunas imágenes que vamos a usar para armar nuestro juego ejemplo.
 
 http://labs.phaser.io/assets/skies/space3.png  
 http://labs.phaser.io/assets/sprites/phaser3-logo.png  
