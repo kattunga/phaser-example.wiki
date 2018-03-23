@@ -25,6 +25,8 @@ http://labs.phaser.io/assets/particles/red.png
 
 En el raiz de nuestro proyecto donde guardamos el engine creamos 2 archivos:
 
+Uno de estos archivos es una pagina web básica que va a contener el juego en una ventana y el otro archivo es el código de nuestro juego.
+
 index.html
 ```
 <!DOCTYPE html>
